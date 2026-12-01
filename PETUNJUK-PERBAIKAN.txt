@@ -1,0 +1,1 @@
+Unggah 4 file ke root repository GitHub. Ganti manifest.webmanifest dan sw.js lama; tambahkan icon-192.png dan icon-512.png. Jangan hapus index.html. Setelah commit dan Pages selesai deploy, buka ulang Chrome.
